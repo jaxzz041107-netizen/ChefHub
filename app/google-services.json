@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "328426470738",
+    "project_id": "chefhub-147a7",
+    "storage_bucket": "chefhub-147a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328426470738:android:127ade2f3fb6f3cbac4e8b",
+        "android_client_info": {
+          "package_name": "com.example.chefhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmJpeWux_rdAQAzwNe4AW202hpTfEzzNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
